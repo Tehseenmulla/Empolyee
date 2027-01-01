@@ -1,1 +1,19 @@
 @import "tailwindcss";
+@keyframes moveFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-150px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-left {
+  animation: moveFromLeft 1.2s ease-out;
+}
+
+
+
